@@ -1,0 +1,16 @@
+{
+  "name": "ukraine-travel",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "css": "sass styles/style.scss public/css/style.css --no-source-map",
+    "build": "npm run css && node build-db.js"
+  },
+  "engines": {
+    "node": ">=22.13.0 <25"
+  },
+  "devDependencies": {
+    "sass": "^1.89.0"
+  }
+}

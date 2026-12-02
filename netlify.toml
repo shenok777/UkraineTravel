@@ -1,0 +1,21 @@
+[build]
+  command = "npm run build"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[functions]
+  directory = "netlify/functions"
+  included_files = ["data/travel.db"]
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/api/news/:id"
+  to = "/.netlify/functions/news?id=:id"
+  status = 200
+
+[[redirects]]
+  from = "/api/news"
+  to = "/.netlify/functions/news"
+  status = 200

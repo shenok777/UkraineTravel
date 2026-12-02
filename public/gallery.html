@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея | Україна туристична</title>
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="vendor/jquery-ui.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="index.html"><img src="images/logo.svg" alt="Логотип">Україна туристична</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu">☰ Меню</button>
+        <nav id="site-menu" aria-label="Основна навігація"><ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про сайт</a></li>
+            <li><a href="gallery.html" class="active" aria-current="page">Галерея</a></li>
+            <li><a href="news.html">Новини</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+        </ul></nav>
+    </header>
+    <main>
+        <section class="content-section">
+            <p class="section-label">Україна у фотографіях</p><h1>Галерея</h1><p class="intro">Натисніть на фотографію, щоб переглянути її у збільшеному розмірі.</p>
+            <div class="gallery-grid">
+            <figure class="gallery-item"><button type="button" class="gallery-button" data-title="Карпати — краєвид з Говерли" aria-label="Збільшити: Карпати — краєвид з Говерли"><img src="images/hoverla.jpg" alt="Карпати — краєвид з Говерли" ></button><figcaption>Карпати — краєвид з Говерли</figcaption></figure>
+            <figure class="gallery-item"><button type="button" class="gallery-button" data-title="Львів — площа Ринок" aria-label="Збільшити: Львів — площа Ринок"><img src="images/lviv.jpg" alt="Львів — площа Ринок" ></button><figcaption>Львів — площа Ринок</figcaption></figure>
+            <figure class="gallery-item"><button type="button" class="gallery-button" data-title="Кам’янець-Подільська фортеця" aria-label="Збільшити: Кам’янець-Подільська фортеця"><img src="images/castle.jpg" alt="Кам’янець-Подільська фортеця" ></button><figcaption>Кам’янець-Подільська фортеця</figcaption></figure>
+            <figure class="gallery-item"><button type="button" class="gallery-button" data-title="Озеро Синевир" aria-label="Збільшити: Озеро Синевир"><img src="images/synevyr.jpg" alt="Озеро Синевир" ></button><figcaption>Озеро Синевир</figcaption></figure>
+            <figure class="gallery-item"><button type="button" class="gallery-button" data-title="Парк «Софіївка»" aria-label="Збільшити: Парк «Софіївка»"><img src="images/park.jpg" alt="Парк «Софіївка»" ></button><figcaption>Парк «Софіївка»</figcaption></figure>
+            <figure class="gallery-item"><button type="button" class="gallery-button" data-title="Софійський собор у Києві" aria-label="Збільшити: Софійський собор у Києві"><img src="images/kyiv.jpg" alt="Софійський собор у Києві" ></button><figcaption>Софійський собор у Києві</figcaption></figure>
+            </div>
+            <div id="photo-dialog" title="Фотографія" hidden><img id="large-photo" alt=""></div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div><strong>Україна туристична</strong><br>Навчальний інформаційний портал</div>
+        <div><a href="about.html#sources">Джерела фотографій</a> · <a href="contacts.html">Контакти</a><br>© 2026</div>
+    </footer>
+    <script src="vendor/jquery.min.js"></script>
+    <script src="vendor/jquery-ui.min.js"></script>
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

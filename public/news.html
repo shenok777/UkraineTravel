@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новини | Україна туристична</title>
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="vendor/jquery-ui.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="index.html"><img src="images/logo.svg" alt="Логотип">Україна туристична</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu">☰ Меню</button>
+        <nav id="site-menu" aria-label="Основна навігація"><ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про сайт</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="news.html" class="active" aria-current="page">Новини</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+        </ul></nav>
+    </header>
+    <main>
+        <section class="content-section">
+            <p class="section-label">Матеріали редакції</p><h1>Новини порталу</h1>
+            <div id="article" hidden></div>
+            <div id="news-list" class="news-grid" aria-live="polite"></div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div><strong>Україна туристична</strong><br>Навчальний інформаційний портал</div>
+        <div><a href="about.html#sources">Джерела фотографій</a> · <a href="contacts.html">Контакти</a><br>© 2026</div>
+    </footer>
+    <script src="vendor/jquery.min.js"></script>
+    <script src="vendor/jquery-ui.min.js"></script>
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
