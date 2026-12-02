@@ -1,3 +1,4 @@
+
 [build]
   command = "npm run build"
   publish = "public"
@@ -8,7 +9,7 @@
 [functions]
   directory = "netlify/functions"
   included_files = ["data/travel.db"]
-  node_bundler = "esbuild"
+  node_bundler = "zisi"
 
 [[redirects]]
   from = "/api/news/:id"
