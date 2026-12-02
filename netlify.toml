@@ -13,7 +13,7 @@
 
 [[redirects]]
   from = "/api/news/:id"
-  to = "/.netlify/functions/news?id=:id"
+  to = "/.netlify/functions/news"
   status = 200
 
 [[redirects]]
